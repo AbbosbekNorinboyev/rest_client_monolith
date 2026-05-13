@@ -1,0 +1,6 @@
+server:
+  port: 6678
+
+spring:
+  application:
+    name: RestClientMonolith
